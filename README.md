@@ -5,23 +5,18 @@
 
 
 <p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud Financial Management Banner" width="100%" />
+</p>
 
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Financial-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Financial-Management?style=flat-square" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Financial-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Financial-Management?style=flat-square" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Financial-Management/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Financial-Management?style=flat-square" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Financial-Management/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Financial-Management?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Financial-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -114,7 +109,7 @@ This repository tracks the modern Cloud Financial Management stack across two di
 
 
 
-> The global Cloud Financial Management, Enterprise Spend, and Close Automation market exceeds **$48 billion+** in 2026 and is projected to surpass **$96 billion by 2033** (**10.5%+ CAGR**), driven by autonomous close AI agents, real-time treasury visibility, and global e-invoicing regulations. Enterprise core suites (**Oracle Financials Cloud**, **SAP S/4HANA Finance**, **Microsoft Dynamics 365 Finance**, **Workday**, **NetSuite**, **Sage Intacct**) and specialized spend/close leaders (**Coupa**, **BlackLine**, **Tipalti**, **FloQast**) anchor commercial deployments, while open-source platforms (**Odoo**, **ERPNext**, **Formance**, **TigerBeetle**, **Apache Fineract**, **Beancount**) empower organizations to build transparent, auditable financial systems.
+> The global Cloud Financial Management, Enterprise Spend, and Close Automation market exceeds **$48 billion+** in 2026 and is projected to surpass **$96 billion by 2033** (**10.5%+ CAGR**), driven by autonomous close AI agents, real-time treasury visibility, and global e-invoicing regulations. **Market Structure:** The enterprise core ERP/CFM tier is **moderately concentrated** among tier-1 incumbents (**Oracle Financials Cloud**, **SAP S/4HANA Finance**, **Microsoft Dynamics 365 Finance**, **Workday**, **NetSuite**, **Sage Intacct**), whereas specialized spend management, close automation (**Coupa**, **BlackLine**, **Tipalti**, **FloQast**), and open-source ledgers (**Odoo**, **ERPNext**, **Formance**, **TigerBeetle**, **Apache Fineract**, **Beancount**) form a **moderately fragmented** ecosystem with strong niche specialization.
 
 
 
@@ -149,3 +144,48 @@ Below is a detailed comparison of commercial Cloud Financial Management, Spend M
 | **[Coupa](https://coupa.com)** | **$8B Acquisition Scale** (Thoma Bravo private equity) | 🛒 AI-driven Total Spend Management platform uniting Business Spend Management (BSM), procurement, invoicing, treasury, and supply chain. | Procure-to-Pay, AP automation, supplier risk, travel & expense, treasury management | **Starts ~$2,500/month** (~$50,000–$200,000+/year for 1–2 modules; 3–5 year enterprise commitment) | **No permanent free tier & no self-serve free trial** (Coupa Supplier Portal is free for suppliers); customized spend-savings demo |
 
 | **[BlackLine](https://blackline.com)** | **~$3.5B–$4.5B+ Public Market Cap** (NASDAQ: BL) | ✅ Enterprise Financial Close & Intercompany Governance platform automating high-volume account reconciliations and journal entries. | Automated bank/PSP matching, close task orchestration, intercompany hub, audit trails | **Starts ~$13,000–$17,500/year** (single-module entry; ~$40,000–$77,000+/year median enterprise contract) | **No permanent free tier & no self-serve free trial**; customized financial close maturity assessment & demo |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category & Focus | Tech Stack / License |
+|:---|:---|:---|:---|
+| **[odoo/odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 🏢 Full-stack open-source ERP with multi-company accounting, invoicing, and bank reconciliation | Python, PostgreSQL · LGPL-3.0 |
+| **[frappe/erpnext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | 📊 Modern open-source ERP featuring multi-currency General Ledger, AP/AR, and budgeting | Python, JS (Frappe) · GPL-3.0 |
+| **[Akaunting/akaunting](https://github.com/Akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/Akaunting/akaunting?style=social&color=white)](https://github.com/Akaunting/akaunting/stargazers) | 💼 Free, online accounting software for small businesses with cash flow, invoicing, and expense tracking | PHP (Laravel) · GPL-3.0 |
+| **[Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)** | [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) | 🧩 Modular ERP & CRM suite with double-entry accounting, billing, and treasury management | PHP · GPL-3.0 |
+| **[beancount/beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | 📝 Plain-text double-entry accounting system with strict validation and SQL-like querying | Python · GPL-2.0 |
+| **[simonmichael/hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | 📒 Fast, reliable plain-text accounting tool with CLI, TUI, and web reporting | Haskell · GPL-3.0 |
+| **[tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)** | [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | ⚡ Distributed financial accounting database engineered for extreme throughput and strict serializability | Zig · Apache-2.0 |
+| **[beancount/fava](https://github.com/beancount/fava)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers) | 📈 Modern web interface for Beancount with interactive balance sheets, income statements, and charts | Python, Svelte · MIT |
+| **[formancehq/ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | 🏦 Programmable double-entry financial ledger with Numscript DSL for fintechs and platforms | Go · Apache-2.0 |
+| **[apache/fineract](https://github.com/apache/fineract)** | [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) | 🌐 Enterprise core banking and financial services platform with GL, loans, and savings | Java · Apache-2.0 |
+| **[tryton/tryton](https://github.com/tryton/tryton)** | [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers) | 🏛️ Three-tier high-level general-purpose ERP & financial accounting framework | Python · GPL-3.0 |
+| **[apache/ofbiz-framework](https://github.com/apache/ofbiz-framework)** | [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers) | 🏗️ Apache Open For Business ERP suite with GL, AP/AR, fixed assets, and cost accounting | Java · Apache-2.0 |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Financial-Management&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Financial-Management&Date)
+
+---
+
+## 💖 Support
+
+If you find this directory helpful, consider giving it a ⭐ on GitHub or sharing it with your finance, FinOps, and engineering teams!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request or Issue to suggest new Cloud Financial Management platforms, open-source ledgers, or pricing updates.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, market cap, and star counts are approximate and subject to change. Always verify directly with the respective vendor or repository.
