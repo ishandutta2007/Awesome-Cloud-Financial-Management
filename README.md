@@ -170,13 +170,18 @@ Below is a detailed comparison of commercial Cloud Financial Management, Spend M
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Financial-Management&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Financial-Management&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Financial-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Financial-Management&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this directory helpful, consider giving it a ⭐ on GitHub or sharing it with your finance, FinOps, and engineering teams!
+Thank you for exploring **Awesome Cloud Financial Management**! 🙏 If you find this directory helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute
+- 📢 **Share** it with your finance, FinOps, and engineering teams
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and updates!
 
 ---
 
